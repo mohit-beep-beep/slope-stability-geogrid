@@ -1,0 +1,71 @@
+measure,Base_ID,n_designs,max_FoS,n_reach_1.30,n_reach_1.40,n_reach_1.50
+geogrid1 (all Sv),S01_G5_C5_P20_G20,80,1.251,0,0,0
+geogrid1 (all Sv),S02_G1_C5_P20_G20,80,1.339,3,0,0
+geogrid1 (all Sv),S03_G3_C5_P20_G17,80,1.375,9,0,0
+geogrid1 (all Sv),S04_G5_C5_P25_G18,80,1.578,22,10,3
+geogrid1 (all Sv),S05_G4_C5_P20_G20,80,1.343,4,0,0
+geogrid1 (all Sv),S06_G2_C5_P20_G20,80,1.432,29,7,0
+geogrid1 (all Sv),S07_G1_C10_P20_G20,80,1.563,49,29,9
+geogrid1 (all Sv),S08_G5_C10_P25_G16,80,1.802,68,53,37
+geogrid1 (all Sv),S09_G3_C5_P30_G16,80,2.049,77,68,59
+geogrid1 (all Sv),S10_G4_C5_P25_G20,80,1.668,67,47,25
+geogrid1 (Sv<=0.8 only),S01_G5_C5_P20_G20,0,,0,0,0
+geogrid1 (Sv<=0.8 only),S02_G1_C5_P20_G20,20,1.316,1,0,0
+geogrid1 (Sv<=0.8 only),S03_G3_C5_P20_G17,20,1.353,4,0,0
+geogrid1 (Sv<=0.8 only),S04_G5_C5_P25_G18,0,,0,0,0
+geogrid1 (Sv<=0.8 only),S05_G4_C5_P20_G20,0,,0,0,0
+geogrid1 (Sv<=0.8 only),S06_G2_C5_P20_G20,20,1.432,6,2,0
+geogrid1 (Sv<=0.8 only),S07_G1_C10_P20_G20,20,1.563,12,6,3
+geogrid1 (Sv<=0.8 only),S08_G5_C10_P25_G16,0,,0,0,0
+geogrid1 (Sv<=0.8 only),S09_G3_C5_P30_G16,20,2.015,20,18,16
+geogrid1 (Sv<=0.8 only),S10_G4_C5_P25_G20,0,,0,0,0
+geogrid1 (Sv<=0.8 only),S11_G1_C5_P20_G19,0,,0,0,0
+geogrid1 (Sv<=0.8 only),S12_G1_C10_P20_G17,0,,0,0,0
+geogrid1 (Sv<=0.8 only),S13_G2_C5_P20_G19,0,,0,0,0
+geogrid1 (Sv<=0.8 only),S14_G2_C5_P20_G16,0,,0,0,0
+geogrid1 (Sv<=0.8 only),S15_G3_C5_P20_G19,0,,0,0,0
+geogrid1 (Sv<=0.8 only),S16_G3_C5_P35_G19,0,,0,0,0
+geogrid1 (Sv<=0.8 only),S17_G4_C5_P20_G19,0,,0,0,0
+geogrid1 (Sv<=0.8 only),S18_G4_C10_P20_G20,0,,0,0,0
+geogrid1 (Sv<=0.8 only),S19_G5_C5_P25_G20,0,,0,0,0
+geogrid1 (Sv<=0.8 only),S20_G5_C10_P30_G18,0,,0,0,0
+geogrid2,S01_G5_C5_P20_G20,40,1.298,0,0,0
+geogrid2,S02_G1_C5_P20_G20,40,1.354,4,0,0
+geogrid2,S03_G3_C5_P20_G17,40,1.393,7,0,0
+geogrid2,S04_G5_C5_P25_G18,40,1.638,20,14,8
+geogrid2,S05_G4_C5_P20_G20,40,1.362,7,0,0
+geogrid2,S06_G2_C5_P20_G20,40,1.437,15,5,0
+geogrid2,S07_G1_C10_P20_G20,40,1.572,25,15,7
+geogrid2,S08_G5_C10_P25_G16,40,1.842,37,30,23
+geogrid2,S09_G3_C5_P30_G16,40,2.078,40,36,31
+geogrid2,S10_G4_C5_P25_G20,40,1.698,35,25,17
+geogrid2,S11_G1_C5_P20_G19,40,1.367,5,0,0
+geogrid2,S12_G1_C10_P20_G17,40,1.647,33,23,14
+geogrid2,S13_G2_C5_P20_G19,40,1.449,18,6,0
+geogrid2,S14_G2_C5_P20_G16,40,1.502,25,12,1
+geogrid2,S15_G3_C5_P20_G19,40,1.366,5,0,0
+geogrid2,S16_G3_C5_P35_G19,40,2.424,40,40,40
+geogrid2,S17_G4_C5_P20_G19,39,1.375,8,0,0
+geogrid2,S18_G4_C10_P20_G20,40,1.545,33,17,6
+geogrid2,S19_G5_C5_P25_G20,40,1.622,20,14,7
+geogrid2,S20_G5_C10_P30_G18,40,2.153,40,40,35
+pile6,S01_G5_C5_P20_G20,43,0.958,0,0,0
+pile6,S02_G1_C5_P20_G20,43,1.211,0,0,0
+pile6,S03_G3_C5_P20_G17,44,1.391,1,0,0
+pile6,S04_G5_C5_P25_G18,43,1.141,0,0,0
+pile6,S05_G4_C5_P20_G20,44,1.274,0,0,0
+pile6,S06_G2_C5_P20_G20,45,1.486,12,4,0
+pile6,S07_G1_C10_P20_G20,44,1.673,32,16,8
+pile6,S08_G5_C10_P25_G16,43,1.806,33,15,10
+pile6,S09_G3_C5_P30_G16,44,1.841,32,17,8
+pile6,S10_G4_C5_P25_G20,44,1.497,27,9,0
+pile6,S11_G1_C5_P20_G19,45,1.267,0,0,0
+pile6,S12_G1_C10_P20_G17,45,1.759,41,31,21
+pile6,S13_G2_C5_P20_G19,44,1.519,16,4,1
+pile6,S14_G2_C5_P20_G16,44,1.643,34,14,6
+pile6,S15_G3_C5_P20_G19,44,1.36,1,0,0
+pile6,S16_G3_C5_P35_G19,42,1.858,42,27,16
+pile6,S17_G4_C5_P20_G19,44,1.303,2,0,0
+pile6,S18_G4_C10_P20_G20,45,1.674,41,19,8
+pile6,S19_G5_C5_P25_G20,42,1.096,0,0,0
+pile6,S20_G5_C10_P30_G18,43,1.871,43,30,17

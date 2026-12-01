@@ -1,0 +1,11 @@
+VERIFICATION LIST (ML candidates to re-run in OptumGX)
+
+Role     control_repeat  core_1.30  sens_1.40_1.50
+Measure                                           
+geogrid               3         48              20
+pile                  3         33              19
+
+total runs: 126 (geogrid 71, pile 55)
+median run time in the batches: geogrid 8 s, pile 7 s -> about 0.3 h in total on one machine (median times from 1 machines' data)
+candidates flagged far from any tested design: 1
+controls first (6 runs); verify_designs.py aborts if they do not reproduce the batch FoS within 3 %.

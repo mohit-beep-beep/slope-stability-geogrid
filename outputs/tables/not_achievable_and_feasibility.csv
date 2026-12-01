@@ -1,0 +1,121 @@
+measure,Base_ID,target,n_candidates,n_feasible,status,best_conservative_pred_FoS,data_max_tested_FoS,data_has_feasible_tested,min_area_m2_per_m,min_strength_NLnp,min_pile_length_m_per_m_run
+geogrid,S01_G5_C5_P20_G20,1.3,2184,0,not achievable with this measure in the tested range,1.1513,1.2984,False,,,
+geogrid,S01_G5_C5_P20_G20,1.4,2184,0,not achievable with this measure in the tested range,1.1513,1.2984,False,,,
+geogrid,S01_G5_C5_P20_G20,1.5,2184,0,not achievable with this measure in the tested range,1.1513,1.2984,False,,,
+geogrid,S02_G1_C5_P20_G20,1.3,1512,0,not achievable with this measure in the tested range,1.2381,1.3539,True,,,
+geogrid,S02_G1_C5_P20_G20,1.4,1512,0,not achievable with this measure in the tested range,1.2381,1.3539,False,,,
+geogrid,S02_G1_C5_P20_G20,1.5,1512,0,not achievable with this measure in the tested range,1.2381,1.3539,False,,,
+geogrid,S03_G3_C5_P20_G17,1.3,1512,99,feasible,1.3252,1.3929,True,122.85,1568.0,
+geogrid,S03_G3_C5_P20_G17,1.4,1512,0,not achievable with this measure in the tested range,1.3252,1.3929,False,,,
+geogrid,S03_G3_C5_P20_G17,1.5,1512,0,not achievable with this measure in the tested range,1.3252,1.3929,False,,,
+geogrid,S04_G5_C5_P25_G18,1.3,2184,930,feasible,1.4715,1.638,True,149.5,2295.0,
+geogrid,S04_G5_C5_P25_G18,1.4,2184,482,feasible,1.4715,1.638,True,202.5,2970.0,
+geogrid,S04_G5_C5_P25_G18,1.5,2184,0,not achievable with this measure in the tested range,1.4715,1.638,True,,,
+geogrid,S05_G4_C5_P20_G20,1.3,2184,0,not achievable with this measure in the tested range,1.2678,1.3621,True,,,
+geogrid,S05_G4_C5_P20_G20,1.4,2184,0,not achievable with this measure in the tested range,1.2678,1.3621,False,,,
+geogrid,S05_G4_C5_P20_G20,1.5,2184,0,not achievable with this measure in the tested range,1.2678,1.3621,False,,,
+geogrid,S06_G2_C5_P20_G20,1.3,1512,377,feasible,1.3639,1.4372,True,81.9,819.0,
+geogrid,S06_G2_C5_P20_G20,1.4,1512,0,not achievable with this measure in the tested range,1.3639,1.4372,True,,,
+geogrid,S06_G2_C5_P20_G20,1.5,1512,0,not achievable with this measure in the tested range,1.3639,1.4372,False,,,
+geogrid,S07_G1_C10_P20_G20,1.3,1512,712,feasible,1.5015,1.5718,True,66.15,724.5,
+geogrid,S07_G1_C10_P20_G20,1.4,1512,277,feasible,1.5015,1.5718,True,85.05,945.0,
+geogrid,S07_G1_C10_P20_G20,1.5,1512,2,feasible,1.5015,1.5718,True,178.5,12495.0,
+geogrid,S08_G5_C10_P25_G16,1.3,2184,1975,feasible,1.8935,1.8425,True,78.0,840.0,
+geogrid,S08_G5_C10_P25_G16,1.4,2184,1661,feasible,1.8935,1.8425,True,97.5,1105.0,
+geogrid,S08_G5_C10_P25_G16,1.5,2184,1349,feasible,1.8935,1.8425,True,117.0,1300.0,
+geogrid,S09_G3_C5_P30_G16,1.3,1512,1339,feasible,1.8332,2.0784,True,37.8,441.0,
+geogrid,S09_G3_C5_P30_G16,1.4,1512,1084,feasible,1.8332,2.0784,True,50.4,535.5,
+geogrid,S09_G3_C5_P30_G16,1.5,1512,840,feasible,1.8332,2.0784,True,63.0,661.5,
+geogrid,S10_G4_C5_P25_G20,1.3,2184,1352,feasible,1.5284,1.6984,True,117.0,1170.0,
+geogrid,S10_G4_C5_P25_G20,1.4,2184,772,feasible,1.5284,1.6984,True,156.0,1560.0,
+geogrid,S10_G4_C5_P25_G20,1.5,2184,219,feasible,1.5284,1.6984,True,188.5,2250.0,
+geogrid,S11_G1_C5_P20_G19,1.3,1512,0,not achievable with this measure in the tested range,1.1939,1.3672,True,,,
+geogrid,S11_G1_C5_P20_G19,1.4,1512,0,not achievable with this measure in the tested range,1.1939,1.3672,False,,,
+geogrid,S11_G1_C5_P20_G19,1.5,1512,0,not achievable with this measure in the tested range,1.1939,1.3672,False,,,
+geogrid,S12_G1_C10_P20_G17,1.3,1512,1104,feasible,1.6492,1.647,True,50.4,535.5,
+geogrid,S12_G1_C10_P20_G17,1.4,1512,781,feasible,1.6492,1.647,True,63.0,661.5,
+geogrid,S12_G1_C10_P20_G17,1.5,1512,458,feasible,1.6492,1.647,True,75.6,787.5,
+geogrid,S13_G2_C5_P20_G19,1.3,1512,407,feasible,1.392,1.4493,True,81.9,850.5,
+geogrid,S13_G2_C5_P20_G19,1.4,1512,0,not achievable with this measure in the tested range,1.392,1.4493,True,,,
+geogrid,S13_G2_C5_P20_G19,1.5,1512,0,not achievable with this measure in the tested range,1.392,1.4493,False,,,
+geogrid,S14_G2_C5_P20_G16,1.3,1512,634,feasible,1.4561,1.502,True,69.3,724.5,
+geogrid,S14_G2_C5_P20_G16,1.4,1512,275,feasible,1.4561,1.502,True,85.05,913.5,
+geogrid,S14_G2_C5_P20_G16,1.5,1512,0,not achievable with this measure in the tested range,1.4561,1.502,True,,,
+geogrid,S15_G3_C5_P20_G19,1.3,1512,159,feasible,1.3557,1.3661,True,101.5,1725.5,
+geogrid,S15_G3_C5_P20_G19,1.4,1512,0,not achievable with this measure in the tested range,1.3557,1.3661,False,,,
+geogrid,S15_G3_C5_P20_G19,1.5,1512,0,not achievable with this measure in the tested range,1.3557,1.3661,False,,,
+geogrid,S16_G3_C5_P35_G19,1.3,1512,1512,feasible,2.1041,2.4245,True,31.5,315.0,
+geogrid,S16_G3_C5_P35_G19,1.4,1512,1462,feasible,2.1041,2.4245,True,34.65,378.0,
+geogrid,S16_G3_C5_P35_G19,1.5,1512,1224,feasible,2.1041,2.4245,True,44.1,441.0,
+geogrid,S17_G4_C5_P20_G19,1.3,2184,116,feasible,1.3076,1.3751,True,232.0,7200.0,
+geogrid,S17_G4_C5_P20_G19,1.4,2184,0,not achievable with this measure in the tested range,1.3076,1.3751,False,,,
+geogrid,S17_G4_C5_P20_G19,1.5,2184,0,not achievable with this measure in the tested range,1.3076,1.3751,False,,,
+geogrid,S18_G4_C10_P20_G20,1.3,2184,1142,feasible,1.572,1.5451,True,130.0,1365.0,
+geogrid,S18_G4_C10_P20_G20,1.4,2184,712,feasible,1.572,1.5451,True,156.0,1690.0,
+geogrid,S18_G4_C10_P20_G20,1.5,2184,290,feasible,1.572,1.5451,True,188.5,2400.0,
+geogrid,S19_G5_C5_P25_G20,1.3,2184,766,feasible,1.5006,1.622,True,149.5,2850.0,
+geogrid,S19_G5_C5_P25_G20,1.4,2184,441,feasible,1.5006,1.622,True,175.5,4350.0,
+geogrid,S19_G5_C5_P25_G20,1.5,2184,2,feasible,1.5006,1.622,True,285.0,15000.0,
+geogrid,S20_G5_C10_P30_G18,1.3,2184,2184,feasible,2.0674,2.1532,True,65.0,650.0,
+geogrid,S20_G5_C10_P30_G18,1.4,2184,1983,feasible,2.0674,2.1532,True,78.0,910.0,
+geogrid,S20_G5_C10_P30_G18,1.5,2184,1638,feasible,2.0674,2.1532,True,97.5,1105.0,
+pile,S01_G5_C5_P20_G20,1.3,153,0,not achievable with this measure in the tested range,0.9134,0.9576,False,,,
+pile,S01_G5_C5_P20_G20,1.4,153,0,not achievable with this measure in the tested range,0.9134,0.9576,False,,,
+pile,S01_G5_C5_P20_G20,1.5,153,0,not achievable with this measure in the tested range,0.9134,0.9576,False,,,
+pile,S02_G1_C5_P20_G20,1.3,153,0,not achievable with this measure in the tested range,1.1972,1.2108,False,,,
+pile,S02_G1_C5_P20_G20,1.4,153,0,not achievable with this measure in the tested range,1.1972,1.2108,False,,,
+pile,S02_G1_C5_P20_G20,1.5,153,0,not achievable with this measure in the tested range,1.1972,1.2108,False,,,
+pile,S03_G3_C5_P20_G17,1.3,153,0,not achievable with this measure in the tested range,1.2514,1.3915,True,,,
+pile,S03_G3_C5_P20_G17,1.4,153,0,not achievable with this measure in the tested range,1.2514,1.3915,False,,,
+pile,S03_G3_C5_P20_G17,1.5,153,0,not achievable with this measure in the tested range,1.2514,1.3915,False,,,
+pile,S04_G5_C5_P25_G18,1.3,153,0,not achievable with this measure in the tested range,1.1522,1.1407,False,,,
+pile,S04_G5_C5_P25_G18,1.4,153,0,not achievable with this measure in the tested range,1.1522,1.1407,False,,,
+pile,S04_G5_C5_P25_G18,1.5,153,0,not achievable with this measure in the tested range,1.1522,1.1407,False,,,
+pile,S05_G4_C5_P20_G20,1.3,153,0,not achievable with this measure in the tested range,1.2359,1.274,False,,,
+pile,S05_G4_C5_P20_G20,1.4,153,0,not achievable with this measure in the tested range,1.2359,1.274,False,,,
+pile,S05_G4_C5_P20_G20,1.5,153,0,not achievable with this measure in the tested range,1.2359,1.274,False,,,
+pile,S06_G2_C5_P20_G20,1.3,153,30,feasible,1.4301,1.4855,True,,,3.8889
+pile,S06_G2_C5_P20_G20,1.4,153,8,feasible,1.4301,1.4855,True,,,4.8611
+pile,S06_G2_C5_P20_G20,1.5,153,0,not achievable with this measure in the tested range,1.4301,1.4855,False,,,
+pile,S07_G1_C10_P20_G20,1.3,153,90,feasible,1.5755,1.6729,True,,,2.4306
+pile,S07_G1_C10_P20_G20,1.4,153,43,feasible,1.5755,1.6729,True,,,3.4028
+pile,S07_G1_C10_P20_G20,1.5,153,15,feasible,1.5755,1.6729,True,,,4.8611
+pile,S08_G5_C10_P25_G16,1.3,153,88,feasible,1.6273,1.806,True,,,3.4722
+pile,S08_G5_C10_P25_G16,1.4,153,44,feasible,1.6273,1.806,True,,,4.1667
+pile,S08_G5_C10_P25_G16,1.5,153,16,feasible,1.6273,1.806,True,,,5.5556
+pile,S09_G3_C5_P30_G16,1.3,153,93,feasible,1.7403,1.8406,True,,,1.9444
+pile,S09_G3_C5_P30_G16,1.4,153,50,feasible,1.7403,1.8406,True,,,2.9167
+pile,S09_G3_C5_P30_G16,1.5,153,21,feasible,1.7403,1.8406,True,,,3.8889
+pile,S10_G4_C5_P25_G20,1.3,153,85,feasible,1.5089,1.4968,True,,,3.4722
+pile,S10_G4_C5_P25_G20,1.4,153,26,feasible,1.5089,1.4968,True,,,5.5556
+pile,S10_G4_C5_P25_G20,1.5,153,1,feasible,1.5089,1.4968,False,,,8.3333
+pile,S11_G1_C5_P20_G19,1.3,153,0,not achievable with this measure in the tested range,1.2344,1.267,False,,,
+pile,S11_G1_C5_P20_G19,1.4,153,0,not achievable with this measure in the tested range,1.2344,1.267,False,,,
+pile,S11_G1_C5_P20_G19,1.5,153,0,not achievable with this measure in the tested range,1.2344,1.267,False,,,
+pile,S12_G1_C10_P20_G17,1.3,153,141,feasible,1.7366,1.7586,True,,,1.9444
+pile,S12_G1_C10_P20_G17,1.4,153,101,feasible,1.7366,1.7586,True,,,2.4306
+pile,S12_G1_C10_P20_G17,1.5,153,55,feasible,1.7366,1.7586,True,,,3.8889
+pile,S13_G2_C5_P20_G19,1.3,153,36,feasible,1.4597,1.519,True,,,3.4028
+pile,S13_G2_C5_P20_G19,1.4,153,12,feasible,1.4597,1.519,True,,,4.8611
+pile,S13_G2_C5_P20_G19,1.5,153,0,not achievable with this measure in the tested range,1.4597,1.519,True,,,
+pile,S14_G2_C5_P20_G16,1.3,153,80,feasible,1.5592,1.6435,True,,,2.4306
+pile,S14_G2_C5_P20_G16,1.4,153,27,feasible,1.5592,1.6435,True,,,3.8889
+pile,S14_G2_C5_P20_G16,1.5,153,7,feasible,1.5592,1.6435,True,,,4.8611
+pile,S15_G3_C5_P20_G19,1.3,153,0,not achievable with this measure in the tested range,1.1606,1.3603,True,,,
+pile,S15_G3_C5_P20_G19,1.4,153,0,not achievable with this measure in the tested range,1.1606,1.3603,False,,,
+pile,S15_G3_C5_P20_G19,1.5,153,0,not achievable with this measure in the tested range,1.1606,1.3603,False,,,
+pile,S16_G3_C5_P35_G19,1.3,153,153,feasible,1.8748,1.8584,True,,,1.9444
+pile,S16_G3_C5_P35_G19,1.4,153,113,feasible,1.8748,1.8584,True,,,1.9444
+pile,S16_G3_C5_P35_G19,1.5,153,60,feasible,1.8748,1.8584,True,,,2.4306
+pile,S17_G4_C5_P20_G19,1.3,153,0,not achievable with this measure in the tested range,1.2566,1.3034,True,,,
+pile,S17_G4_C5_P20_G19,1.4,153,0,not achievable with this measure in the tested range,1.2566,1.3034,False,,,
+pile,S17_G4_C5_P20_G19,1.5,153,0,not achievable with this measure in the tested range,1.2566,1.3034,False,,,
+pile,S18_G4_C10_P20_G20,1.3,153,111,feasible,1.5494,1.6738,True,,,2.7778
+pile,S18_G4_C10_P20_G20,1.4,153,42,feasible,1.5494,1.6738,True,,,4.8611
+pile,S18_G4_C10_P20_G20,1.5,153,9,feasible,1.5494,1.6738,True,,,6.9444
+pile,S19_G5_C5_P25_G20,1.3,153,0,not achievable with this measure in the tested range,1.0931,1.0961,False,,,
+pile,S19_G5_C5_P25_G20,1.4,153,0,not achievable with this measure in the tested range,1.0931,1.0961,False,,,
+pile,S19_G5_C5_P25_G20,1.5,153,0,not achievable with this measure in the tested range,1.0931,1.0961,False,,,
+pile,S20_G5_C10_P30_G18,1.3,153,141,feasible,1.8051,1.8714,True,,,2.7778
+pile,S20_G5_C10_P30_G18,1.4,153,92,feasible,1.8051,1.8714,True,,,3.4722
+pile,S20_G5_C10_P30_G18,1.5,153,51,feasible,1.8051,1.8714,True,,,4.1667

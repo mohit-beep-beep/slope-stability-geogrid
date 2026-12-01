@@ -1,0 +1,3 @@
+batch,pairs,violations_any,violations_gt_noise,worst_drop_pct
+geogrid1,7570,5,0,0.051
+geogrid2,3964,0,0,0.0

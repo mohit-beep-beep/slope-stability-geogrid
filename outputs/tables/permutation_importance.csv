@@ -1,0 +1,27 @@
+dataset,model,group,base_rmse,delta_rmse,delta_sd,delta_rel_to_base
+geogrid,linear_leaf_tree,"slope inputs (c/gH, tan phi, tan beta, H)",0.0492,0.14497,0.00584,2.94627
+geogrid,linear_leaf_tree,FoS0,0.0492,0.0394,0.00304,0.80069
+geogrid,linear_leaf_tree,"grid length (L/H, N L/H)",0.0492,0.15678,0.00657,3.18642
+geogrid,linear_leaf_tree,"layers (N, Sv/H)",0.0492,0.01364,0.00143,0.27715
+geogrid,linear_leaf_tree,"strength (n_p/gH, N n_p/gH)",0.0492,0.02402,0.00293,0.48822
+geogrid,extratrees,"slope inputs (c/gH, tan phi, tan beta, H)",0.06599,0.1297,0.00562,1.9654
+geogrid,extratrees,FoS0,0.06599,0.0077,0.0006,0.11661
+geogrid,extratrees,"grid length (L/H, N L/H)",0.06599,0.12303,0.00436,1.86433
+geogrid,extratrees,"layers (N, Sv/H)",0.06599,0.00341,0.0005,0.05166
+geogrid,extratrees,"strength (n_p/gH, N n_p/gH)",0.06599,0.00888,0.00093,0.13461
+pile,hgb,"slope inputs (c/gH, tan phi, tan beta, H)",0.0276,0.05126,0.00255,1.85717
+pile,hgb,FoS0,0.0276,0.00387,0.00065,0.14036
+pile,hgb,"position (Pos, Pos^2, Pos x Lp)",0.0276,0.10619,0.00452,3.84721
+pile,hgb,length (Lp/H),0.0276,0.02802,0.00131,1.01517
+pile,extratrees,"slope inputs (c/gH, tan phi, tan beta, H)",0.03045,0.04871,0.00305,1.59956
+pile,extratrees,FoS0,0.03045,0.00141,0.00018,0.04616
+pile,extratrees,"position (Pos, Pos^2, Pos x Lp)",0.03045,0.09309,0.00482,3.05723
+pile,extratrees,length (Lp/H),0.03045,0.04365,0.00237,1.43356
+slope625,ridge_quadratic,c/gH,0.00963,0.50833,0.06959,52.78162
+slope625,ridge_quadratic,tan phi,0.00963,0.40654,0.06743,42.2126
+slope625,ridge_quadratic,tan beta,0.00963,0.07299,0.02824,7.57861
+slope625,ridge_quadratic,H,0.00963,8e-05,4e-05,0.0081
+slope625,extratrees,c/gH,0.02094,0.50173,0.07273,23.95473
+slope625,extratrees,tan phi,0.02094,0.40743,0.0553,19.45279
+slope625,extratrees,tan beta,0.02094,0.01451,0.00632,0.69284
+slope625,extratrees,H,0.02094,0.00273,0.00165,0.13016

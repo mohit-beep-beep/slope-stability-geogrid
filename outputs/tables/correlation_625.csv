@@ -1,0 +1,6 @@
+,Cohesion_kPa,Friction_Angle_deg,Unit_Weight_Dry_kN_m3,Slope_Height_m,Slope_Angle_deg
+Cohesion_kPa,1.0,0.0,0.0,-0.0,0.0
+Friction_Angle_deg,0.0,1.0,0.0,0.0,0.0
+Unit_Weight_Dry_kN_m3,0.0,0.0,1.0,-0.0,0.0
+Slope_Height_m,-0.0,0.0,-0.0,1.0,-0.088
+Slope_Angle_deg,0.0,0.0,0.0,-0.088,1.0

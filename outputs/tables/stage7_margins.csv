@@ -1,0 +1,5 @@
+measure,model,margin90,rows_used
+geogrid,hgb_monotonic,0.0567,"Sv<=0.8 tested designs, 20 slopes"
+geogrid,extratrees,0.0478,"Sv<=0.8 tested designs, 20 slopes"
+pile,hgb,0.0317,"all clean tested designs, 20 slopes"
+pile,extratrees,0.0355,"all clean tested designs, 20 slopes"

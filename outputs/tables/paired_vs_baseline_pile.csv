@@ -1,0 +1,22 @@
+variant,model,best_baseline,n_slopes,slopes_better,mean_rmse_diff,ci_low,ci_high,verdict
+fos0_FoS,extratrees,ridge_quadratic,20,14,-0.0018,-0.0178,0.0161,not distinguishable
+fos0_FoS,hgb,ridge_quadratic,20,9,0.0105,-0.0075,0.0276,not distinguishable
+fos0_FoS,linear_leaf_tree,ridge_quadratic,20,2,0.0225,0.0044,0.0395,worse
+fos0_FoS,mean,ridge_quadratic,20,1,0.1752,0.1387,0.2096,worse
+fos0_FoS,mlp_extra,ridge_quadratic,20,0,0.095,0.0611,0.1351,worse
+fos0_FoS,mlr,ridge_quadratic,20,2,0.0146,0.001,0.0239,worse
+fos0_FoS,rf,ridge_quadratic,20,10,0.0075,-0.0093,0.0249,not distinguishable
+fos0_ratio,extratrees,ridge_quadratic,20,18,-0.0154,-0.0189,-0.0112,better
+fos0_ratio,hgb,ridge_quadratic,20,20,-0.0148,-0.0188,-0.0115,better
+fos0_ratio,linear_leaf_tree,ridge_quadratic,20,6,0.0043,-0.001,0.0096,not distinguishable
+fos0_ratio,mean,ridge_quadratic,20,0,0.0699,0.0624,0.077,worse
+fos0_ratio,mlp_extra,ridge_quadratic,20,0,0.1097,0.0677,0.1577,worse
+fos0_ratio,mlr,ridge_quadratic,20,0,0.0211,0.0177,0.0246,worse
+fos0_ratio,rf,ridge_quadratic,20,17,-0.0115,-0.015,-0.0079,better
+nofos0_FoS,extratrees,mlr,20,12,0.0097,-0.0139,0.0382,not distinguishable
+nofos0_FoS,hgb,mlr,20,10,0.0345,0.0011,0.0742,worse
+nofos0_FoS,linear_leaf_tree,mlr,20,14,0.0253,-0.0068,0.0721,not distinguishable
+nofos0_FoS,mean,mlr,20,0,0.1542,0.1238,0.1893,worse
+nofos0_FoS,mlp_extra,mlr,20,1,0.076,0.0402,0.1149,worse
+nofos0_FoS,rf,mlr,20,11,0.0338,-0.0006,0.0738,not distinguishable
+nofos0_FoS,ridge_quadratic,mlr,20,16,-0.0008,-0.0239,0.0307,not distinguishable

@@ -1,0 +1,6 @@
+dataset,raw_rows,rows_after_cleaning,design_rows_used_for_training,slopes_or_groups,runs_per_slope,noise_floor_pct
+625 unreinforced set,625,625,625,5 geometries x 125 soils,125 soils per geometry,1.0
+geogrid batch 1,810,810,800,10 slopes,81 (1 unreinforced + 80 designs),1.0
+geogrid batch 2,822,820,799,20 slopes,41 (1 unreinforced + 40 designs),1.0
+pile row (6 mesh steps),920,920,875,20 slopes,46 (1 unreinforced + 45 designs),1.5
+pile row (3 mesh steps),920,920,0,20 slopes,"mesh-sensitivity figure only, never trained on",

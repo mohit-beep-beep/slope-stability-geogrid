@@ -1,0 +1,5 @@
+model,subset,slope_L_0p5_to_1p0,slope_L_1p2_to_1p5
+linear_leaf_tree,Sv<=0.8,0.4453,0.4249
+linear_leaf_tree,Sv>0.8 (batch-1 style),0.4394,0.331
+extratrees,Sv<=0.8,0.3787,0.2147
+extratrees,Sv>0.8 (batch-1 style),0.3718,0.1174

@@ -1,0 +1,9 @@
+dataset,model,fos0_source,rmse,rel_rmse_pct,bias,false_safe_rate_130,false_safe_of_predicted_safe_130,margin90
+geogrid,linear_leaf_tree,true FoS0 (as reported in Stages 3-4),0.0492,3.5352,-0.0089,0.0131,0.0292,0.0247
+geogrid,linear_leaf_tree,FoS0 from model C,0.0465,3.4435,-0.0005,0.0188,0.0398,0.0294
+geogrid,extratrees,true FoS0 (as reported in Stages 3-4),0.0507,3.281,0.0041,0.0275,0.0568,0.059
+geogrid,extratrees,FoS0 from model C,0.0537,3.5371,0.0127,0.045,0.0891,0.0685
+pile,hgb,true FoS0 (as reported in Stages 3-4),0.0276,1.9405,0.0005,0.0137,0.0336,0.0287
+pile,hgb,FoS0 from model C,0.0309,2.3118,0.0094,0.024,0.0571,0.0399
+pile,extratrees,true FoS0 (as reported in Stages 3-4),0.0281,1.8893,0.0008,0.0183,0.0441,0.0283
+pile,extratrees,FoS0 from model C,0.0319,2.3041,0.0097,0.0263,0.0618,0.0396

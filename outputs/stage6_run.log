@@ -1,0 +1,25 @@
+importance geogrid linear_leaf_tree
+importance geogrid extratrees
+importance pile hgb
+importance pile extratrees
+importance slope625 ridge_quadratic
+importance slope625 extratrees
+data (Stage 1) slope of FoS/FoS0 vs L/H below 1.0 and above 1.2:
+    batch  slope_below_1_0  slope_above_1_2
+geogrid1            0.474            0.020
+geogrid2            0.448            0.304
+fitted models:
+            model                 subset  slope_L_0p5_to_1p0  slope_L_1p2_to_1p5
+linear_leaf_tree                Sv<=0.8               0.445               0.425
+linear_leaf_tree Sv>0.8 (batch-1 style)               0.439               0.331
+      extratrees                Sv<=0.8               0.379               0.215
+      extratrees Sv>0.8 (batch-1 style)               0.372               0.117
+           model variable  slopes  slopes_with_drop_over_noise  worst_drop_pct  mean_worst_drop_pct
+linear_leaf_tree L_over_H      20                            0           0.881               -0.880
+linear_leaf_tree N_layers      20                            0           0.243                0.010
+linear_leaf_tree      n_p      20                            5           8.533                1.121
+      extratrees L_over_H      20                            0           0.220               -0.084
+      extratrees N_layers      20                            0           0.951                0.247
+      extratrees      n_p      20                            0           0.387                0.189
+pile extratrees: predicted best position in 0.3-0.6 for 20/20 slopes; matches data-best position within 0.1 for 20/20; worst predicted length drop 1.86 % (3 slopes above noise)
+pile hgb: predicted best position in 0.3-0.6 for 20/20 slopes; matches data-best position within 0.1 for 20/20; worst predicted length drop 2.28 % (4 slopes above noise)

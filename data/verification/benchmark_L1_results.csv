@@ -1,0 +1,3 @@
+Variant,Flow_rule,Status,FoS_API,FoS_Log,FoS_Last_Stable,FoS_Last_Unstable,Elements_Final,Mobilized_Volume_m3_per_m,Run_Time_sec,Project_File,Hostname,Timestamp
+B1_associated,associated,Success,1.3115646839141846,1.312,,1.312,1463,169.3,8.89,C:\Users\Public\OPTUM CE\OPTUM GX\plugins\PythonIDE\Benchmark_NH7_L1\NH7_L1_B1_associated.gxx,DESKTOP-UVOK0VS,2026-11-29 17:25:17
+B2_nonassociated,nonassociated,Success,1.3115646839141846,1.312,,1.312,1463,169.3,8.51,C:\Users\Public\OPTUM CE\OPTUM GX\plugins\PythonIDE\Benchmark_NH7_L1\NH7_L1_B2_nonassociated.gxx,DESKTOP-UVOK0VS,2026-11-29 17:25:25

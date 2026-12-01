@@ -1,0 +1,22 @@
+group,variable,min,max,distinct_values
+625 set,Slope_Height_m,7.0,10.0,2
+625 set,Slope_Angle_deg,30.0,45.0,3
+625 set,Cohesion_kPa,5.0,25.0,5
+625 set,Friction_Angle_deg,20.0,40.0,5
+625 set,Unit_Weight_Dry_kN_m3,16.0,20.0,5
+625 set,Factor_of_Safety,0.6994365453720093,3.740586042404175,589
+slopes S01-S20,H_m,7.0,10.0,2
+slopes S01-S20,Beta_deg,30.0,45.0,3
+slopes S01-S20,c_kPa,5.0,10.0,2
+slopes S01-S20,phi_deg,20.0,35.0,4
+slopes S01-S20,gamma_kN_m3,16.0,20.0,5
+geogrid designs (Sv <= 0.8 m),N_layers,9.0,25.0,17
+geogrid designs (Sv <= 0.8 m),Sv_m,0.3889,0.7778,22
+geogrid designs (Sv <= 0.8 m),L_over_H,0.507,1.495,59
+geogrid designs (Sv <= 0.8 m),n_p_kN_per_m,10.6,78.5,59
+geogrid designs (Sv <= 0.8 m),FoS,0.8300938606262207,2.424479722976685,899
+"geogrid designs (all, incl. batch 1 wide spacing)",Sv_m,0.3889,3.3333,35
+"geogrid designs (all, incl. batch 1 wide spacing)",FoS,0.787127673625946,2.424479722976685,1599
+pile designs,Pos_frac,0.1,0.9,9
+pile designs,Lp_over_H,0.5,1.5,5
+pile designs,FoS,0.7354136109352112,1.871401309967041,875

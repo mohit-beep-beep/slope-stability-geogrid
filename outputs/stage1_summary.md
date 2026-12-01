@@ -1,0 +1,25 @@
+# Stage 1 summary (numbers printed by scripts/ml/stage1_eda.py)
+
+- 625 set: FoS<1 in 31 of 625 runs
+- Figure 2 SKIPPED: data/verification/slope_625_with_bishop_check.csv not found
+- geogrid1: 7570 dominance pairs; FoS lower for the stronger design in 5 (any size), in 0 by more than the 1 % noise floor; worst drop 0.05 %
+- geogrid2: 3964 dominance pairs; FoS lower for the stronger design in 0 (any size), in 0 by more than the 1 % noise floor; worst drop 0.00 %
+- geogrid1: mean within-slope standardised effect on FoS - L/H 0.91, N 0.17, n_p 0.16; d(FoS/FoS0)/d(L/H) = 0.47 below L/H 1.0 and 0.02 above 1.2
+- geogrid2: mean within-slope standardised effect on FoS - L/H 0.98, N 0.06, n_p 0.03; d(FoS/FoS0)/d(L/H) = 0.45 below L/H 1.0 and 0.30 above 1.2
+- pile6: longer pile lowered FoS by more than 1.5 % in 10 of 695 length steps; worst drop 8.35 %
+- pile6: best position (over Lp/H) lies between 0.4 and 0.8 of the run
+- geogrid1 (Sv<=0.8 only): no tested design reaches 1.30 on 0 of 5 slopes []
+- geogrid1 (Sv<=0.8 only): no tested design reaches 1.40 on 2 of 5 slopes ['S02', 'S03']
+- geogrid1 (Sv<=0.8 only): no tested design reaches 1.50 on 3 of 5 slopes ['S02', 'S03', 'S06']
+- geogrid2: no tested design reaches 1.30 on 1 of 20 slopes ['S01']
+- geogrid2: no tested design reaches 1.40 on 7 of 20 slopes ['S01', 'S02', 'S03', 'S05', 'S11', 'S15', 'S17']
+- geogrid2: no tested design reaches 1.50 on 9 of 20 slopes ['S01', 'S02', 'S03', 'S05', 'S06', 'S11', 'S13', 'S15', 'S17']
+- pile6: no tested design reaches 1.30 on 6 of 20 slopes ['S01', 'S02', 'S04', 'S05', 'S11', 'S19']
+- pile6: no tested design reaches 1.40 on 9 of 20 slopes ['S01', 'S02', 'S03', 'S04', 'S05', 'S11', 'S15', 'S17', 'S19']
+- pile6: no tested design reaches 1.50 on 11 of 20 slopes ['S01', 'S02', 'S03', 'S04', 'S05', 'S06', 'S10', 'S11', 'S15', 'S17', 'S19']
+- mesh: 3-step vs 6-step FoS differ by mean 0.38 %, median |diff| 0.36 %, max |diff| 7.52 %; 25 unstable runs marked
+- corr/VIF 625: n=625, max |r| = 0.09, max VIF = 1.0
+- corr/VIF geogrid_design: n=1599, max |r| = 0.77, max VIF = 2.5
+- corr/VIF geogrid_features: n=1599, max |r| = 0.84, max VIF = 3.9
+- corr/VIF pile_design: n=875, max |r| = 0.01, max VIF = 1.0
+- corr/VIF pile_features: n=875, max |r| = 0.45, max VIF = 1.3

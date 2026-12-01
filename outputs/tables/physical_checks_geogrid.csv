@@ -1,0 +1,7 @@
+model,variable,slopes,slopes_with_drop_over_noise,worst_drop_pct,mean_worst_drop_pct
+linear_leaf_tree,L_over_H,20,0,0.881,-0.88
+linear_leaf_tree,N_layers,20,0,0.243,0.01
+linear_leaf_tree,n_p,20,5,8.533,1.121
+extratrees,L_over_H,20,0,0.22,-0.084
+extratrees,N_layers,20,0,0.951,0.247
+extratrees,n_p,20,0,0.387,0.189

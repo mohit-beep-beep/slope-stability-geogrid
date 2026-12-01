@@ -1,0 +1,41 @@
+
+== geogrid1: geogrid_batch1_ALL.csv - 810 rows read
+   810 rows kept, 810 for training, 10 slopes, runs per slope 81-81
+   written: data/processed/geogrid1_clean.csv
+
+== geogrid2: geogrid_batch2_ALL.csv - 822 rows read
+   removed S18_G4_C10_P20_G20_D023: failed run or FoS <= 0 (no final mesh step)
+   removed S18_G4_C10_P20_G20_D025: failed run or FoS <= 0 (no final mesh step)
+   kept but Use_for_training=False: S17_G4_C5_P20_G19_D001 (last step 1.021 %, noise nan %, flags: nan)
+   820 rows kept, 819 for training, 20 slopes, runs per slope 41-41
+   written: data/processed/geogrid2_clean.csv
+
+== pile6: pile6_ALL.csv - 920 rows read
+   kept but Use_for_training=False: S01_G5_C5_P20_G20_P018 (last step 1.171 %, noise 1.258 %, flags: mesh not converged (>1% last step))
+   kept but Use_for_training=False: S01_G5_C5_P20_G20_P026 (last step 1.093 %, noise 2.428 %, flags: mesh not converged (>1% last step))
+   kept but Use_for_training=False: S02_G1_C5_P20_G20_P019 (last step 1.524 %, noise 2.65 %, flags: mesh not converged (>1% last step))
+   kept but Use_for_training=False: S02_G1_C5_P20_G20_P020 (last step 1.478 %, noise 1.469 %, flags: mesh not converged (>1% last step))
+   kept but Use_for_training=False: S03_G3_C5_P20_G17_P015 (last step 1.943 %, noise 2.293 %, flags: mesh not converged (>1% last step))
+   kept but Use_for_training=False: S04_G5_C5_P25_G18_P015 (last step 1.394 %, noise 1.69 %, flags: mesh not converged (>1% last step))
+   kept but Use_for_training=False: S04_G5_C5_P25_G18_P026 (last step 1.845 %, noise 1.866 %, flags: mesh not converged (>1% last step))
+   kept but Use_for_training=False: S05_G4_C5_P20_G20_P027 (last step 1.034 %, noise 1.029 %, flags: mesh not converged (>1% last step))
+   kept but Use_for_training=False: S07_G1_C10_P20_G20_P014 (last step 1.318 %, noise 1.328 %, flags: mesh not converged (>1% last step))
+   kept but Use_for_training=False: S08_G5_C10_P25_G16_P005 (last step 1.941 %, noise 1.965 %, flags: mesh not converged (>1% last step))
+   kept but Use_for_training=False: S08_G5_C10_P25_G16_P015 (last step 1.126 %, noise 1.132 %, flags: mesh not converged (>1% last step))
+   kept but Use_for_training=False: S09_G3_C5_P30_G16_P018 (last step 1.38 %, noise 1.389 %, flags: mesh not converged (>1% last step))
+   kept but Use_for_training=False: S10_G4_C5_P25_G20_P023 (last step 1.244 %, noise 1.642 %, flags: mesh not converged (>1% last step))
+   kept but Use_for_training=False: S13_G2_C5_P20_G19_P014 (last step 1.085 %, noise 1.091 %, flags: mesh not converged (>1% last step))
+   kept but Use_for_training=False: S14_G2_C5_P20_G16_P028 (last step 1.353 %, noise 1.362 %, flags: mesh not converged (>1% last step))
+   kept but Use_for_training=False: S15_G3_C5_P20_G19_P008 (last step 1.559 %, noise 1.569 %, flags: mesh not converged (>1% last step))
+   kept but Use_for_training=False: S16_G3_C5_P35_G19_P013 (last step 1.486 %, noise 1.478 %, flags: mesh not converged (>1% last step))
+   kept but Use_for_training=False: S16_G3_C5_P35_G19_P016 (last step 1.064 %, noise 1.07 %, flags: mesh not converged (>1% last step))
+   kept but Use_for_training=False: S16_G3_C5_P35_G19_P018 (last step 2.461 %, noise 3.229 %, flags: mesh not converged (>1% last step))
+   kept but Use_for_training=False: S17_G4_C5_P20_G19_P022 (last step 1.128 %, noise 1.292 %, flags: mesh not converged (>1% last step))
+   kept but Use_for_training=False: S19_G5_C5_P25_G20_P021 (last step 1.608 %, noise 1.546 %, flags: mesh not converged (>1% last step))
+   kept but Use_for_training=False: S19_G5_C5_P25_G20_P022 (last step 1.007 %, noise 1.004 %, flags: mesh not converged (>1% last step))
+   kept but Use_for_training=False: S19_G5_C5_P25_G20_P026 (last step 1.342 %, noise 1.414 %, flags: mesh not converged (>1% last step))
+   kept but Use_for_training=False: S20_G5_C10_P30_G18_P022 (last step 1.495 %, noise 1.485 %, flags: mesh not converged (>1% last step))
+   kept but Use_for_training=False: S20_G5_C10_P30_G18_P031 (last step 1.623 %, noise 1.632 %, flags: mesh not converged (>1% last step))
+   920 rows kept, 895 for training, 20 slopes, runs per slope 46-46
+   mesh noise (last 3 steps): median 0.30 %, max 3.23 %
+   written: data/processed/pile6_clean.csv

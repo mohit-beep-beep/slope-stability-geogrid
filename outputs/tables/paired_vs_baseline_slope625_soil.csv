@@ -1,0 +1,15 @@
+variant,model,best_baseline,n_slopes,slopes_better,mean_rmse_diff,ci_low,ci_high,verdict
+base,extratrees,ridge_quadratic,125,30,0.0047,0.0027,0.0072,worse
+base,hgb,ridge_quadratic,125,19,0.0104,0.0084,0.0126,worse
+base,linear_leaf_tree,ridge_quadratic,125,13,0.0095,0.0082,0.011,worse
+base,mean,ridge_quadratic,125,0,0.5275,0.488,0.5683,worse
+base,mlp_extra,ridge_quadratic,125,0,0.0597,0.0563,0.0634,worse
+base,mlr,ridge_quadratic,125,0,0.0617,0.0571,0.0663,worse
+base,rf,ridge_quadratic,125,3,0.0212,0.0185,0.0244,worse
+phys,extratrees,ridge_quadratic,125,52,0.0023,0.0008,0.0041,worse
+phys,hgb,ridge_quadratic,125,8,0.0116,0.0101,0.0132,worse
+phys,linear_leaf_tree,ridge_quadratic,125,13,0.0069,0.0059,0.0079,worse
+phys,mean,ridge_quadratic,125,0,0.5292,0.4873,0.5705,worse
+phys,mlp_extra,ridge_quadratic,125,0,0.0633,0.06,0.0668,worse
+phys,mlr,ridge_quadratic,125,0,0.0218,0.019,0.0251,worse
+phys,rf,ridge_quadratic,125,4,0.0122,0.01,0.0145,worse
