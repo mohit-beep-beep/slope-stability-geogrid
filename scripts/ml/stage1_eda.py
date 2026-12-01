@@ -65,10 +65,9 @@ def fig1_625(d):
 def fig2_bishop():
     path = "data/verification/slope_625_with_bishop_check.csv"
     if not os.path.exists(path):
-        note("Figure 2 SKIPPED: data/verification/slope_625_with_bishop_check.csv not found")
+        note("Figure 2 not made: data/verification/slope_625_with_bishop_check.csv not found")
         return
-    b = pd.read_csv(path)
-    note(f"Bishop file found with columns {list(b.columns)}; plot not written (column names to confirm)")
+    note("Figure 2 (OptumGX vs Bishop) is made by scripts/ml/stage5_bishop_check.py")
 
 
 # ---------- monotonicity ----------

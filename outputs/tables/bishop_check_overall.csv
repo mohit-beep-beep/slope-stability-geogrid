@@ -1,0 +1,2 @@
+group,n,mean_dev_pct,sd_dev_pct,min_dev_pct,max_dev_pct,rmse_FoS,mae_FoS,r2_OptumGX_vs_Bishop,share_within_1pct,share_within_0p5pct,rms_dev_pct
+all 625 runs,625,-0.26784,0.37494,-1.33349,0.41295,0.00994,0.00685,0.99971,0.9392,0.7728,0.46054

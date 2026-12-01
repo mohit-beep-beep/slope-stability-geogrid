@@ -66,12 +66,12 @@ Table 2 (variable ranges, also `report_table2_variable_ranges.csv`):
 
 ## 2. Exploration and physics checks (Stage 1)
 
-Script: `stage1_eda.py`. Files: `outputs/stage1_summary.md`, `monotonicity_geogrid.csv`, `monotonicity_pile.csv`, `feasibility_counts.csv`, `vif.csv`, `correlation_*.csv`, `geogrid_within_slope_effects.csv`. Figures 1, 3, 4, 5, 6, 12 (Figure 2 not made, see section 11).
+Script: `stage1_eda.py`. Files: `outputs/stage1_summary.md`, `monotonicity_geogrid.csv`, `monotonicity_pile.csv`, `feasibility_counts.csv`, `vif.csv`, `correlation_*.csv`, `geogrid_within_slope_effects.csv`. Figures 1, 3, 4, 5, 6, 12 (Figure 2, the Bishop comparison, is in section 6).
 
 Numbers printed by the script:
 
 - 625 set: FoS<1 in 31 of 625 runs
-- Figure 2 SKIPPED: data/verification/slope_625_with_bishop_check.csv not found
+- Figure 2 (OptumGX vs Bishop) is made by scripts/ml/stage5_bishop_check.py
 - geogrid1: 7570 dominance pairs; FoS lower for the stronger design in 5 (any size), in 0 by more than the 1 % noise floor; worst drop 0.05 %
 - geogrid2: 3964 dominance pairs; FoS lower for the stronger design in 0 (any size), in 0 by more than the 1 % noise floor; worst drop 0.00 %
 - geogrid1: mean within-slope standardised effect on FoS - L/H 0.91, N 0.17, n_p 0.16; d(FoS/FoS0)/d(L/H) = 0.47 below L/H 1.0 and 0.02 above 1.2
@@ -327,7 +327,16 @@ Table 3c (leave-one-soil-triplet-out has 125 folds and a paired test over soils;
 | pile | extratrees | true FoS0 (as reported in Stages 3-4) | 0.0281 | 1.8893 | 0.0183 | 0.0283 |
 | pile | extratrees | FoS0 from model C | 0.0319 | 2.3041 | 0.0263 | 0.0396 |
 
-**Limits.** The S slopes lie inside the 625 grid, so these FoS0 errors are interpolation errors; a soil outside the grid will be worse. **The planned Bishop limit-equilibrium comparison was not done**: `slope_625_with_bishop_check.csv` is not in `data/verification/`.
+**Independent check of the OptumGX 625 runs against Bishop limit equilibrium** (Figure 2; script `stage5_bishop_check.py`; files `bishop_check_*.csv`, `data/verification/slope_625_with_bishop_check.csv`). The file holds the same 625 runs (their FoS equals the raw 625 file) and a Bishop FoS for each; the restricted and unrestricted Bishop values are identical in every row. Deviation = 100 (OptumGX - Bishop) / Bishop:
+
+- Over all 625 runs the mean deviation is -0.27 % (SD 0.37 %, range -1.33 to 0.41 %); RMSE on FoS 0.0099; 94 % of runs agree within 1 % and 77 % within 0.5 %. OptumGX is slightly lower than Bishop on average.
+- Design decisions: OptumGX and Bishop disagree on "FoS >= 1.0" in 0 of 625 runs and on "FoS >= 1.30" in 2 (largest FoS gap among those 0.008).
+- By geometry (deviation, %): G1 mean -0.06 (SD 0.19); G2 mean -0.58 (SD 0.31); G3 mean -0.11 (SD 0.29); G4 mean -0.55 (SD 0.33); G5 mean -0.04 (SD 0.29). G2 and G4 (both 30 deg slopes) deviate more than the others; why was not investigated.
+- Context for model C: its held-out error against OptumGX is 0.54 % (relative RMS), about the size of the OptumGX-to-Bishop gap (0.46 %), so further accuracy gains on the 625 set would be inside the difference between two independent methods.
+
+**In plain language.** An independent, much simpler method (Bishop, a slip-circle calculation) gives almost the same factor of safety as OptumGX on the 625 set, which supports using the OptumGX runs as the reference data. This is the only external check of the unreinforced runs in this pipeline; it says nothing about the reinforced runs. The columns `dom` (all zero) and `lam` in the Bishop file were not interpreted.
+
+**Limits.** The S slopes lie inside the 625 grid, so these FoS0 errors are interpolation errors; a soil outside the grid will be worse.
 
 ## 7. What the models learned, and is it physical? (Stage 6)
 
@@ -557,7 +566,7 @@ Novelty: the project brief allows only the statement "to the authors' knowledge,
 
 ## 11. Open items
 
-- Figure 2 (OptumGX vs Bishop limit equilibrium for the 625 set) and the Bishop comparison in Stage 5 are not done: `slope_625_with_bishop_check.csv` is not in `data/verification/`.
+- The Bishop check covers only the unreinforced 625 runs; there is no independent check of the reinforced runs other than the OptumGX control repeats.
 - `batch_*.py` and the `*_designs.csv` files were not available; `verify_designs.py` was built from `pilot_reinforcement_3.py` and checked by the control runs. The NH-7 benchmark and pilots in `data/verification` were not re-analysed here.
 - 20 slopes limit every conclusion; a second, independent set of slopes would be the most valuable addition. Errors are slope-correlated (S08 in verification).
 - n_p is weakly identified in batch 2 (length dominates); the plateau in L/H is only partly reproduced; the pile length effect is smoothed by the models.
@@ -566,7 +575,7 @@ Novelty: the project brief allows only the statement "to the authors' knowledge,
 ## Appendix A. Figures (300 dpi PNG in `figures/`; captions)
 
 - `fig01_fos_625_by_geometry.png`: Unreinforced FoS of the 625 simulated slopes by geometry (box = quartiles, whiskers = range). Dashed line: FoS = 1.
-- `(not made)`: Figure 2: OptumGX vs Bishop limit equilibrium for the 625 set. Not made: the Bishop comparison file is missing.
+- `fig02_optumgx_vs_bishop.png`: OptumGX against Bishop limit-equilibrium FoS for the 625 runs, coloured by geometry (left; grey band = 1 %) and the deviation in percent of Bishop against Bishop FoS (right).
 - `fig03_geogrid_fos_vs_design.png`: Geogrid FoS against L/H, number of layers and strength for four slopes of batch 2 (S05, S10, S16, S18). Other variables vary between points.
 - `fig04_pile_fos_vs_position.png`: Pile FoS against position along the slope (0 = crest) for each Lp/H, four slopes. Dashed: FoS = 1.30; dotted: unreinforced FoS.
 - `fig05_pile_mesh_3_vs_6.png`: Pile FoS with 3 and 6 mesh-adaptivity steps. Left: run-by-run; right: difference. Red: the 25 mesh-unstable runs excluded from training.
@@ -635,6 +644,7 @@ python scripts/ml/stage3_geogrid.py all
 python scripts/ml/stage4_pile.py all
 python scripts/ml/stage4_ratio_check.py
 python scripts/ml/stage5_unreinforced.py all
+python scripts/ml/stage5_bishop_check.py
 python scripts/ml/stage6_interpret.py all
 python scripts/ml/stage7_optimise.py
 python scripts/ml/stage8_make_verification_list.py

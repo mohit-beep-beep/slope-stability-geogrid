@@ -1,7 +1,7 @@
 # Stage 1 summary (numbers printed by scripts/ml/stage1_eda.py)
 
 - 625 set: FoS<1 in 31 of 625 runs
-- Figure 2 SKIPPED: data/verification/slope_625_with_bishop_check.csv not found
+- Figure 2 (OptumGX vs Bishop) is made by scripts/ml/stage5_bishop_check.py
 - geogrid1: 7570 dominance pairs; FoS lower for the stronger design in 5 (any size), in 0 by more than the 1 % noise floor; worst drop 0.05 %
 - geogrid2: 3964 dominance pairs; FoS lower for the stronger design in 0 (any size), in 0 by more than the 1 % noise floor; worst drop 0.00 %
 - geogrid1: mean within-slope standardised effect on FoS - L/H 0.91, N 0.17, n_p 0.16; d(FoS/FoS0)/d(L/H) = 0.47 below L/H 1.0 and 0.02 above 1.2

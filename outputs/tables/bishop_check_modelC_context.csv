@@ -1,0 +1,4 @@
+comparison,relative_rms_pct
+model C (soil held out) vs OptumGX,0.5431
+Bishop vs OptumGX,0.4641
+model C (soil held out) vs Bishop,0.634

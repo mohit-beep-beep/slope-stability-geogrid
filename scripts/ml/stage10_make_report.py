@@ -230,7 +230,7 @@ def sec_eda():
     e = rd("geogrid_within_slope_effects")
     w("## 2. Exploration and physics checks (Stage 1)", "",
       "Script: `stage1_eda.py`. Files: `outputs/stage1_summary.md`, `monotonicity_geogrid.csv`, `monotonicity_pile.csv`, `feasibility_counts.csv`, `vif.csv`, `correlation_*.csv`, "
-      "`geogrid_within_slope_effects.csv`. Figures 1, 3, 4, 5, 6, 12 (Figure 2 not made, see section 11).", "",
+      "`geogrid_within_slope_effects.csv`. Figures 1, 3, 4, 5, 6, 12 (Figure 2, the Bishop comparison, is in section 6).", "",
       "Numbers printed by the script:", "", *lines, "",
       "Within each slope, how strongly each geogrid variable moves FoS (standardised effect; slope of FoS/FoS0 against L/H below 1.0 and above 1.2):", "", *md(e, 3), "",
       "**In plain language.** More length, layers or strength should never lower FoS, and the data respect that for geogrids (violations are far below the noise floor). "
@@ -362,8 +362,30 @@ def sec_625():
       f"- **Geometry held out** (extrapolating to a different height/angle, only 5 folds): best tuned model {bg['model']} RMSE {bg['rmse_mean']:.3f} with the physics-based inputs; results vary a lot between models and feature sets, so treat them as a rough guide.", "",
       f"**FoS0 hand-off to the reinforced models.** With each soil held out, model C reproduces the FoS0 of S01-S20 (as run in the geogrid batch 2) with mean |error| {f0['modelC_vs_geogrid2_pct'].abs().mean():.2f} % and maximum {f0['modelC_vs_geogrid2_pct'].abs().max():.2f} %. "
       "Effect on the best ratio models when this predicted FoS0 replaces the true one:", "", *md(dep[["dataset", "model", "fos0_source", "rmse", "rel_rmse_pct", "false_safe_rate_130", "margin90"]], 4), "",
-      "**Limits.** The S slopes lie inside the 625 grid, so these FoS0 errors are interpolation errors; a soil outside the grid will be worse. "
-      "**The planned Bishop limit-equilibrium comparison was not done**: `slope_625_with_bishop_check.csv` is not in `data/verification/`.", "")
+      *bishop_section(), "",
+      "**Limits.** The S slopes lie inside the 625 grid, so these FoS0 errors are interpolation errors; a soil outside the grid will be worse.", "")
+
+
+def bishop_section():
+    o = rd("bishop_check_overall").iloc[0]
+    by = rd("bishop_check_by_geometry")
+    dec = rd("bishop_check_decisions")
+    ctx = rd("bishop_check_modelC_context").set_index("comparison")["relative_rms_pct"]
+    d1, d13 = dec[dec["threshold"] == 1.0].iloc[0], dec[dec["threshold"] == 1.3].iloc[0]
+    return ["**Independent check of the OptumGX 625 runs against Bishop limit equilibrium** (Figure 2; script `stage5_bishop_check.py`; "
+            "files `bishop_check_*.csv`, `data/verification/slope_625_with_bishop_check.csv`). The file holds the same 625 runs (their FoS equals the raw 625 file) and a Bishop FoS for each; "
+            "the restricted and unrestricted Bishop values are identical in every row. Deviation = 100 (OptumGX - Bishop) / Bishop:", "",
+            f"- Over all {int(o['n'])} runs the mean deviation is {o['mean_dev_pct']:.2f} % (SD {o['sd_dev_pct']:.2f} %, range {o['min_dev_pct']:.2f} to {o['max_dev_pct']:.2f} %); "
+            f"RMSE on FoS {o['rmse_FoS']:.4f}; {100 * o['share_within_1pct']:.0f} % of runs agree within 1 % and {100 * o['share_within_0p5pct']:.0f} % within 0.5 %. OptumGX is slightly lower than Bishop on average.",
+            f"- Design decisions: OptumGX and Bishop disagree on \"FoS >= 1.0\" in {int(d1['n_disagree'])} of 625 runs and on \"FoS >= 1.30\" in {int(d13['n_disagree'])} "
+            f"(largest FoS gap among those {d13['max_FoS_gap_in_disagreements']:.3f}).",
+            "- By geometry (deviation, %): " + "; ".join(f"{r.group} mean {r.mean_dev_pct:.2f} (SD {r.sd_dev_pct:.2f})" for r in by.itertuples()) +
+            ". G2 and G4 (both 30 deg slopes) deviate more than the others; why was not investigated.",
+            f"- Context for model C: its held-out error against OptumGX is {ctx['model C (soil held out) vs OptumGX']:.2f} % (relative RMS), about the size of the OptumGX-to-Bishop gap "
+            f"({ctx['Bishop vs OptumGX']:.2f} %), so further accuracy gains on the 625 set would be inside the difference between two independent methods.", "",
+            "**In plain language.** An independent, much simpler method (Bishop, a slip-circle calculation) gives almost the same factor of safety as OptumGX on the 625 set, "
+            "which supports using the OptumGX runs as the reference data. This is the only external check of the unreinforced runs in this pipeline; it says nothing about the reinforced runs. "
+            "The columns `dom` (all zero) and `lam` in the Bishop file were not interpreted."]
 
 
 def sec_interpret():
@@ -483,7 +505,7 @@ def sec_end():
       "No literature search was repeated in this pipeline; the authors must check it. The papers in `references/` were not re-read by this pipeline, and no other paper is cited here; "
       "any citation added later must be checked against its source.", "",
       "## 11. Open items", "",
-      "- Figure 2 (OptumGX vs Bishop limit equilibrium for the 625 set) and the Bishop comparison in Stage 5 are not done: `slope_625_with_bishop_check.csv` is not in `data/verification/`.",
+      "- The Bishop check covers only the unreinforced 625 runs; there is no independent check of the reinforced runs other than the OptumGX control repeats.",
       "- `batch_*.py` and the `*_designs.csv` files were not available; `verify_designs.py` was built from `pilot_reinforcement_3.py` and checked by the control runs. The NH-7 benchmark and pilots in `data/verification` were not re-analysed here.",
       "- 20 slopes limit every conclusion; a second, independent set of slopes would be the most valuable addition. Errors are slope-correlated (S08 in verification).",
       "- n_p is weakly identified in batch 2 (length dominates); the plateau in L/H is only partly reproduced; the pile length effect is smoothed by the models.",
@@ -492,7 +514,7 @@ def sec_end():
 
 FIGS = [
     ("fig01_fos_625_by_geometry.png", "Unreinforced FoS of the 625 simulated slopes by geometry (box = quartiles, whiskers = range). Dashed line: FoS = 1."),
-    ("(not made)", "Figure 2: OptumGX vs Bishop limit equilibrium for the 625 set. Not made: the Bishop comparison file is missing."),
+    ("fig02_optumgx_vs_bishop.png", "OptumGX against Bishop limit-equilibrium FoS for the 625 runs, coloured by geometry (left; grey band = 1 %) and the deviation in percent of Bishop against Bishop FoS (right)."),
     ("fig03_geogrid_fos_vs_design.png", "Geogrid FoS against L/H, number of layers and strength for four slopes of batch 2 (S05, S10, S16, S18). Other variables vary between points."),
     ("fig04_pile_fos_vs_position.png", "Pile FoS against position along the slope (0 = crest) for each Lp/H, four slopes. Dashed: FoS = 1.30; dotted: unreinforced FoS."),
     ("fig05_pile_mesh_3_vs_6.png", "Pile FoS with 3 and 6 mesh-adaptivity steps. Left: run-by-run; right: difference. Red: the 25 mesh-unstable runs excluded from training."),
@@ -541,7 +563,7 @@ def domain(t7):
       "Run from the project folder with Python 3.12 (numpy, pandas, scipy, scikit-learn, matplotlib, joblib):", "",
       "```", "python scripts/ml/prepare_data.py", "python scripts/ml/stage0_audit.py", "python scripts/ml/stage1_eda.py", "python scripts/ml/test_no_leakage.py",
       "python scripts/ml/stage3_geogrid.py all", "python scripts/ml/stage4_pile.py all", "python scripts/ml/stage4_ratio_check.py", "python scripts/ml/stage5_unreinforced.py all",
-      "python scripts/ml/stage6_interpret.py all", "python scripts/ml/stage7_optimise.py", "python scripts/ml/stage8_make_verification_list.py",
+      "python scripts/ml/stage5_bishop_check.py", "python scripts/ml/stage6_interpret.py all", "python scripts/ml/stage7_optimise.py", "python scripts/ml/stage8_make_verification_list.py",
       "# run scripts/simulation/verify_designs.py in the OptumGX IDE, put verify_results.csv in outputs/", "python scripts/ml/stage9_compare.py", "python scripts/ml/stage10_make_report.py", "```", "")
 
 
